@@ -88,11 +88,11 @@ Cursos: Google Data Analytics (Coursera, em andamento: 3 de 8 módulos), Alura, 
 ## 📂 Projetos
 
 - [**calculadora-juros-compostos-java**](https://github.com/LuisFernandoDrumond/calculadora-juros-compostos-java): simulador de investimento com aporte mensal, em Java
+- [**estudos-sql**](https://github.com/LuisFernandoDrumond/estudos-sql): consultas SQL organizadas por tema
 
 Em construção:
 
 - `analise-tesouro-direto`: análise de dados abertos do Tesouro Direto com Python (pandas e matplotlib)
-- `estudos-sql`: consultas SQL organizadas por tema
 
 <br>
 
