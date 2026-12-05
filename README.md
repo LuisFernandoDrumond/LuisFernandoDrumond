@@ -18,7 +18,7 @@ Hoje estudo **análise de dados** no curso **Google Data Analytics**, do Courser
 
 Também participo de olimpíadas do conhecimento: conquistei a **Medalha de Ouro na OLITEF 2026**, a olimpíada de educação financeira do Tesouro Nacional e da B3, e medalhas de bronze na OMASP 2026 (Matemática) e na OLISP 2025 (Língua Portuguesa).
 
-Busco minha primeira oportunidade como **Jovem Aprendiz** ou **estagiário** em **Tecnologia e Dados**, para aprender com uma equipe, aplicar o que já estudei e continuar evoluindo. Para mostrar na prática o que estou aprendendo, estou construindo projetos que serão publicados aqui: uma análise dos dados abertos do Tesouro Direto, uma calculadora de juros compostos em Java e um repositório de estudos de SQL.
+Busco minha primeira oportunidade como **Jovem Aprendiz** ou **estagiário** em **Tecnologia e Dados**, para aprender com uma equipe, aplicar o que já estudei e continuar evoluindo. Para mostrar na prática o que estou aprendendo, publiquei aqui alguns projetos: uma análise dos dados abertos do Tesouro Direto, uma calculadora de juros compostos em Java e um repositório de estudos de SQL.
 
 <br>
 
@@ -89,10 +89,7 @@ Cursos: Google Data Analytics (Coursera, em andamento: 3 de 8 módulos), Alura, 
 
 - [**calculadora-juros-compostos-java**](https://github.com/LuisFernandoDrumond/calculadora-juros-compostos-java): simulador de investimento com aporte mensal, em Java
 - [**estudos-sql**](https://github.com/LuisFernandoDrumond/estudos-sql): consultas SQL organizadas por tema
-
-Em construção:
-
-- `analise-tesouro-direto`: análise de dados abertos do Tesouro Direto com Python (pandas e matplotlib)
+- [**analise-tesouro-direto**](https://github.com/LuisFernandoDrumond/analise-tesouro-direto): análise de dados abertos do Tesouro Direto com Python (pandas e matplotlib)
 
 <br>
 
